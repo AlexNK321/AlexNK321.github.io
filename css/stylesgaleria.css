@@ -1,0 +1,156 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: white;
+    color: #0b1f3a;
+}
+
+.header{
+background: #0b1f3a;
+color: white;
+padding: 15px 30px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo-titulo{
+display: flex;
+align-items: center;
+gap: 15px;
+}
+
+.logo{
+width: 60px;
+height: auto;
+}
+
+.logo-titulo h1{
+font-size: 22px;
+}
+
+.logo-titulo p{
+font-size: 14px;
+opacity: 0.8;
+}
+
+.menu a{
+color: white;
+text-decoration: none;
+margin-left: 20px;
+font-weight: bold;
+}
+
+.menu a:hover{
+text-decoration: underline;
+}
+
+.portada{
+height: 300px;
+background: linear-gradient(rgba(11,31,58,0.7), rgba(11,31,58,0.7)),
+url("/images/fondo12.jpg");
+background-size: cover;
+background-position: center;
+display: flex;
+align-items: center;
+padding: 30px;
+}
+
+.portada-texto{
+color: white;
+max-width: 800px;
+}
+
+.portada-texto h2{
+font-size: 32px;
+margin-bottom: 10px;
+}
+
+.portada-texto p{
+margin-bottom: 15px;
+font-size: 16px;
+text-align: justify;
+}
+
+.boton{
+display: inline-block;
+background: white;
+color: #0b1f3a;
+padding: 10px 15px;
+border-radius: 8px;
+text-decoration: none;
+font-weight: bold;
+}
+
+.boton:hover{
+opacity: 0.85;
+}
+.info{
+padding: 40px 30px;
+text-align: center;
+}
+
+.info h2{
+font-size: 26px;
+margin-bottom: 25px;
+}
+
+.acercade{
+padding: 40px 30px;
+text-align: center;
+}
+
+.acercade h2{
+font-size: 26px;
+margin-bottom: 25px;
+}
+
+.cards{
+display: flex;
+justify-content: center;
+gap: 200px;
+flex-wrap: wrap;
+}
+
+.card{
+margin: 0% 2%;
+background: #f2f5ff;
+border-radius: 12px;
+padding: 20px 25px 20px 25px;
+width: 800px;
+box-shadow: 0px 0px 8px rgba(0,0,0,0.1);
+text-align: justify;
+}
+
+.card h3{
+margin-bottom: 15px;
+color: #0b1f3a;
+text-align: center;
+text-decoration: underline 3px;
+}
+.card img{
+width: 100%;
+height: 500px;
+border-radius: 10px;
+object-fit: cover;
+margin-bottom: 15px;
+}
+
+.footer{
+background: #0b1f3a;
+color: white;
+text-align: center;
+padding: 20px;
+margin-top: 30px;
+font-size: 14px;
+}
+
+.footer a{
+    color: white;
+    font-weight: bold;
+}
